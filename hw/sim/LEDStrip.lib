@@ -1,0 +1,20 @@
+* Aggregate model of one analog constant-voltage LED-strip channel.
+* A = common anode, K = channel cathode.
+* VF   = total forward voltage of one series string (Nseries * Vf_die).
+* RDYN = dynamic resistance of all parallel segments, including die and
+*        segment resistors: RDYN = (Nseries*Rd_die + Rsegment) / Nparallel.
+* RSER = optional wiring resistance; LSER = optional wiring inductance.
+* ROFF = very high off-state resistance used below the forward threshold.
+*
+* Example for a white channel at 24 V:
+*   6 dice in series, Vf_die=3.2 V, Rd_die=10 ohm, Rsegment=180 ohm,
+*   25 parallel segments, each segment at 20 mA:
+*   VF=19.2, RDYN=(6*10+180)/25=9.6 ohm, channel current about 0.5 A.
+*
+* This is a piecewise-linear load intended for switching-time simulation.
+* Replace VF and RDYN with values calculated from the actual strip.
+.SUBCKT LEDSTRIP A K PARAMS: VF=19.2 RDYN=9.6 RSER=1u LSER=100n ROFF=1e9
+RSER A N1 {RSER}
+LSER N1 N2 {LSER}
+BLOAD N2 K I=if(V(N2,K)>{VF}, (V(N2,K)-{VF})/{RDYN}, V(N2,K)/{ROFF})
+.ENDS LEDSTRIP

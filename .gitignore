@@ -1,0 +1,27 @@
+# KiCad: automatic backups, lock files, autosave, cache
+*-backups/
+~*
+*.lck
+_autosave-*
+fp-info-cache
+# .kicad_prl is user-specific UI state (may contain local absolute paths) - not versioned
+*.kicad_prl
+
+# Production: regenerable outputs
+production/
+gerber/
+*.gbr
+*.gbrjob
+*.drl
+*.pos
+erc_report.json
+
+# LTspice: simulation outputs (DO version .asc/.spi/.lib/.spice.txt)
+*.raw
+*.log
+*.net
+*.db
+
+# Python
+__pycache__/
+*.pyc

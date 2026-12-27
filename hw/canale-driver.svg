@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1050" viewBox="0 0 1700 1050" role="img" aria-labelledby="title desc">
+  <title id="title">Canale LED low-side 5/12/24 V con IRLML0060 e driver a componenti discreti</title>
+  <desc id="desc">Schema elettrico con simboli di MOSFET, transistor NPN, zener, resistenze e LED. Il GPIO alto spegne il LED, il GPIO basso lo accende; con GPIO hi-Z il canale resta spento tramite R_BU.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#222"/>
+    </marker>
+    <marker id="arrowBlue" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#1f618d"/>
+    </marker>
+    <style>
+      .wire { stroke:#222; stroke-width:3; fill:none; stroke-linecap:round; stroke-linejoin:round; }
+      .power { stroke:#b03a2e; stroke-width:3; fill:none; stroke-linecap:round; stroke-linejoin:round; }
+      .signal { stroke:#1f618d; stroke-width:3; fill:none; stroke-linecap:round; stroke-linejoin:round; }
+      .sym { stroke:#111; stroke-width:3; fill:#fff; stroke-linecap:round; stroke-linejoin:round; }
+      .thin { stroke:#111; stroke-width:2; fill:none; stroke-linecap:round; stroke-linejoin:round; }
+      .dot { fill:#222; }
+      .title { font:700 30px Arial, sans-serif; fill:#17202a; }
+      .subtitle { font:16px Arial, sans-serif; fill:#566573; }
+      .label { font:700 17px Arial, sans-serif; fill:#17202a; }
+      .value { font:15px Arial, sans-serif; fill:#34495e; }
+      .small { font:14px Arial, sans-serif; fill:#566573; }
+      .pin { font:13px Arial, sans-serif; fill:#566573; }
+      .powerText { font:700 17px Arial, sans-serif; fill:#b03a2e; }
+      .signalText { font:700 16px Arial, sans-serif; fill:#1f618d; }
+      .noteTitle { font:700 20px Arial, sans-serif; fill:#17202a; }
+      .note { font:16px Arial, sans-serif; fill:#2e4053; }
+      .noteSmall { font:14px Arial, sans-serif; fill:#566573; }
+      .tableHead { font:700 16px Arial, sans-serif; fill:#fff; }
+      .tableText { font:16px Arial, sans-serif; fill:#17202a; }
+    </style>
+  </defs>
+
+  <rect width="1700" height="1050" fill="#fff"/>
+  <text x="60" y="55" class="title">Canale LED low-side 5/12/24 V — driver a componenti discreti</text>
+  <text x="60" y="85" class="subtitle">IRLML0060 + MMBT5551 + zener 12 V · soltanto VLED e GPIO 3,3 V · nessun rail 5 V aggiuntivo</text>
+
+  <!-- VLED rail -->
+  <path d="M140 160 H1100" class="power"/>
+  <text x="140" y="140" class="powerText">+VLED (5 / 12 / 24 V)</text>
+  <circle cx="400" cy="160" r="5" class="dot" fill="#b03a2e"/>
+  <circle cx="430" cy="160" r="5" class="dot" fill="#b03a2e"/>
+  <circle cx="1100" cy="160" r="5" class="dot" fill="#b03a2e"/>
+
+  <!-- R_BU from VLED to Q2 base -->
+  <path d="M400 160 V230 M400 300 V490" class="power"/>
+  <rect x="385" y="230" width="30" height="70" class="sym"/>
+  <text x="370" y="252" text-anchor="end" class="label">R_BU</text>
+  <text x="370" y="272" text-anchor="end" class="value">150 kΩ</text>
+
+  <!-- R_G from VLED to gate -->
+  <path d="M430 160 V210 M430 280 V400" class="power"/>
+  <rect x="415" y="210" width="30" height="70" class="sym"/>
+  <text x="460" y="232" class="label">R_G</text>
+  <text x="460" y="252" class="value">10 kΩ</text>
+  <text x="460" y="272" class="small">0,25 W cons.</text>
+
+  <!-- Gate node -->
+  <path d="M430 400 H765" class="wire"/>
+  <circle cx="430" cy="400" r="5" class="dot"/>
+  <circle cx="560" cy="400" r="5" class="dot"/>
+  <circle cx="660" cy="400" r="5" class="dot"/>
+  <circle cx="740" cy="400" r="5" class="dot"/>
+  <text x="485" y="382" class="small">nodo gate</text>
+
+  <!-- ESP32 GPIO and R_B -->
+  <rect x="55" y="455" width="125" height="70" rx="6" fill="#eaf2f8" stroke="#1f618d" stroke-width="2"/>
+  <text x="117" y="483" text-anchor="middle" class="signalText">ESP32</text>
+  <text x="117" y="507" text-anchor="middle" class="small">GPIO 3,3 V</text>
+  <path d="M180 490 H250 M320 490 H455" class="signal"/>
+  <rect x="250" y="475" width="70" height="30" class="sym"/>
+  <text x="250" y="452" class="label">R_B</text>
+  <text x="250" y="432" class="value">2,2 kΩ</text>
+  <path d="M400 490 H455" class="signal"/>
+  <circle cx="400" cy="490" r="5" class="dot" fill="#1f618d"/>
+  <text x="365" y="520" text-anchor="end" class="small">base Q2</text>
+
+  <!-- Q2 NPN, collector at 560,400; emitter at 560,580; base at 455,490 -->
+  <g transform="translate(525 490)">
+    <path d="M-70 0 H-10 M-10 -35 V35 M-10 -15 L35 -55 V-90 M-10 15 L35 55 V90" class="sym"/>
+    <path d="M12 32 L35 55" class="thin" marker-end="url(#arrow)"/>
+    <text x="-2" y="-48" class="pin">C</text>
+    <text x="-2" y="66" class="pin">E</text>
+    <text x="-62" y="-12" class="pin">B</text>
+  </g>
+  <path d="M560 580 V650" class="wire"/>
+  <text x="580" y="525" class="label">Q2</text>
+  <text x="580" y="545" class="value">MMBT5551</text>
+
+  <!-- D1 zener, cathode at gate -->
+  <path d="M660 400 V440 M660 500 V650" class="wire"/>
+  <path d="M630 450 V440 H690 V450" class="sym"/>
+  <path d="M630 500 L690 500 L660 440 Z" class="sym"/>
+  <text x="625" y="452" text-anchor="end" class="label">D1</text>
+  <text x="625" y="472" text-anchor="end" class="value">BZT52C12</text>
+  <text x="625" y="492" text-anchor="end" class="small">catodo al gate</text>
+
+  <!-- R_PD gate to GND -->
+  <path d="M740 400 V440 M740 520 V650" class="wire"/>
+  <rect x="725" y="440" width="30" height="80" class="sym"/>
+  <text x="775" y="465" class="label">R_PD</text>
+  <text x="775" y="485" class="value">330 kΩ</text>
+
+  <!-- Q1 N-MOS with body diode -->
+  <g transform="translate(855 400)">
+    <path d="M-90 0 H-35 M-35 -45 V45 M0 -45 V-15 M0 -10 V10 M0 15 V45" class="sym"/>
+    <path d="M0 -30 H45 V-100 M0 30 H45 V100" class="sym"/>
+    <path d="M35 0 H5" class="thin" marker-end="url(#arrow)"/>
+    <path d="M20 -15 V15" class="thin"/>
+    <!-- body diode: anode at source, cathode at drain -->
+    <path d="M45 -30 H70 V-20 M70 20 V30 H45" class="thin"/>
+    <path d="M60 -10 V-20 H80 V-10" class="thin"/>
+    <path d="M60 20 L80 20 L70 -20 Z" class="sym"/>
+    <text x="-82" y="-12" class="pin">G</text>
+    <text x="52" y="-82" class="pin">D</text>
+    <text x="52" y="82" class="pin">S</text>
+  </g>
+  <path d="M900 500 V650" class="wire"/>
+  <text x="955" y="365" class="label">Q1</text>
+  <text x="955" y="387" class="value">IRLML0060</text>
+
+  <!-- LED load and Out -->
+  <path d="M900 300 H1100" class="wire"/>
+  <circle cx="900" cy="300" r="5" class="dot"/>
+  <circle cx="1100" cy="300" r="5" class="dot"/>
+  <text x="995" y="280" class="label">Out</text>
+  <path d="M1100 160 V200 M1100 250 V300" class="power"/>
+  <path d="M1075 200 H1125 L1100 250 Z" class="sym"/>
+  <path d="M1070 250 H1130" class="sym"/>
+  <path d="M1135 215 L1165 180 M1145 235 L1175 200" class="thin" marker-end="url(#arrow)"/>
+  <text x="1160" y="265" class="label">Canale LED</text>
+  <text x="1160" y="287" class="small">anodo comune</text>
+
+  <!-- Common GND rail -->
+  <path d="M560 650 H900" class="wire"/>
+  <circle cx="560" cy="650" r="5" class="dot"/>
+  <circle cx="660" cy="650" r="5" class="dot"/>
+  <circle cx="740" cy="650" r="5" class="dot"/>
+  <path d="M900 650 V670 M865 670 H935 M875 683 H925 M887 696 H913" class="sym"/>
+  <text x="950" y="687" class="label">GND</text>
+
+  <!-- Explanation panel -->
+  <rect x="1320" y="150" width="320" height="540" rx="10" fill="#f8f9f9" stroke="#d5dbdb" stroke-width="2"/>
+  <text x="1350" y="190" class="noteTitle">Funzionamento</text>
+  <text x="1350" y="235" class="note">GPIO HIGH (3,3 V)</text>
+  <text x="1350" y="260" class="noteSmall">Q2 ON → gate basso → Q1 OFF</text>
+  <text x="1350" y="310" class="note">GPIO LOW (0 V)</text>
+  <text x="1350" y="335" class="noteSmall">Q2 OFF → gate caricato → Q1 ON</text>
+  <text x="1350" y="385" class="note">GPIO hi-Z / reset</text>
+  <text x="1350" y="410" class="noteSmall">R_BU accende Q2 → Q1 OFF</text>
+  <line x1="1350" y1="445" x2="1610" y2="445" stroke="#d5dbdb" stroke-width="2"/>
+  <text x="1350" y="485" class="note">PWM invertito via firmware</text>
+  <text x="1350" y="525" class="noteSmall">100% luce = GPIO basso</text>
+  <text x="1350" y="550" class="noteSmall">0% luce = GPIO alto o hi-Z</text>
+  <text x="1350" y="600" class="noteSmall">D1 limita il gate a circa 12 V.</text>
+  <text x="1350" y="625" class="noteSmall">A 5 V il gate è circa 4,85 V.</text>
+
+  <!-- Truth table -->
+  <rect x="60" y="770" width="1580" height="210" rx="10" fill="#fff" stroke="#d5dbdb" stroke-width="2"/>
+  <rect x="60" y="770" width="1580" height="45" rx="10" fill="#34495e"/>
+  <text x="85" y="800" class="tableHead">Stato GPIO</text>
+  <text x="430" y="800" class="tableHead">Q2</text>
+  <text x="650" y="800" class="tableHead">Gate Q1</text>
+  <text x="970" y="800" class="tableHead">Canale LED</text>
+  <text x="1250" y="800" class="tableHead">Nota</text>
+  <line x1="60" y1="815" x2="1640" y2="815" stroke="#d5dbdb" stroke-width="2"/>
+  <line x1="60" y1="865" x2="1640" y2="865" stroke="#e5e8e8" stroke-width="2"/>
+  <line x1="60" y1="915" x2="1640" y2="915" stroke="#e5e8e8" stroke-width="2"/>
+  <text x="85" y="845" class="tableText">HIGH (3,3 V)</text>
+  <text x="430" y="845" class="tableText">ON</text>
+  <text x="650" y="845" class="tableText">≈ 0 V</text>
+  <text x="970" y="845" class="tableText">SPENTO</text>
+  <text x="1250" y="845" class="tableText">spegnimento attivo</text>
+  <text x="85" y="895" class="tableText">LOW (0 V)</text>
+  <text x="430" y="895" class="tableText">OFF</text>
+  <text x="650" y="895" class="tableText">da VLED / clamp</text>
+  <text x="970" y="895" class="tableText">ACCESO</text>
+  <text x="1250" y="895" class="tableText">duty da complementare</text>
+  <text x="85" y="945" class="tableText">hi-Z / reset</text>
+  <text x="430" y="945" class="tableText">ON tramite R_BU</text>
+  <text x="650" y="945" class="tableText">≈ 0 V</text>
+  <text x="970" y="945" class="tableText">SPENTO</text>
+  <text x="1250" y="945" class="tableText">con VLED presente</text>
+
+  <text x="60" y="1020" class="noteSmall">Schema concettuale: verificare ERC/DRC e power sequencing prima del PCB, soprattutto con ESP32 completamente spento e VLED presente.</text>
+</svg>
