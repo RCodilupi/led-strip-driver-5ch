@@ -20,3 +20,8 @@
 6. **Never commit**: `*-backups/`, `~*`, `*.lck`, `_autosave-*`, `*.kicad_prl`,
    LTspice outputs (`*.raw`, `*.log`, `*.net`, `*.db`), `__pycache__/`.
 7. **FW releases**: tag `fw/vX.Y.Z` on `main` after merging the release branch.
+8. **Documentation**: project knowledge lives in `docs/` (English, public
+   technical data only, no personal data). Keep it in sync with every design
+   change (components, values, topology).
+9. **Session startup**: before starting any new task, read `README.md`, this
+   file and `docs/` to load the project context.

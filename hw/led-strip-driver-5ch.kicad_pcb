@@ -150,7 +150,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "12V"
+		(property "Value" "BZT52C12"
 			(at 0 2.1 0)
 			(layer "F.Fab")
 			(uuid "59354157-9ede-4496-a156-f6dfe1815478")
@@ -161,7 +161,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://diotec.com/request/datasheet/bzt52c2v4.pdf"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -441,7 +441,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Q_NPN_BEC"
+		(property "Value" "PMBT3904"
 			(at 0 2.4 0)
 			(layer "F.Fab")
 			(uuid "91c2dffc-4c29-405d-a109-674f504f5a3c")
@@ -452,7 +452,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMBT3904-Q.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1021,7 +1021,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "12V"
+		(property "Value" "BZT52C12"
 			(at 0 2.1 0)
 			(layer "F.Fab")
 			(uuid "01659e43-6bea-446b-adda-7564becc8c8d")
@@ -1032,7 +1032,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://diotec.com/request/datasheet/bzt52c2v4.pdf"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1312,7 +1312,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "12V"
+		(property "Value" "BZT52C12"
 			(at 0 2.1 0)
 			(layer "F.Fab")
 			(uuid "259e0a7c-395a-442b-b9b3-6835f88ea8cc")
@@ -1323,7 +1323,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://diotec.com/request/datasheet/bzt52c2v4.pdf"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1603,7 +1603,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Q_NPN_BEC"
+		(property "Value" "PMBT3904"
 			(at 0 2.4 0)
 			(layer "F.Fab")
 			(uuid "a2625641-2139-482f-a129-89d4417d5fb1")
@@ -1614,7 +1614,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMBT3904-Q.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2024,7 +2024,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Q_NMOS_GSD"
+		(property "Value" "IRLML0060TRPBF"
 			(at 0 2.4 90)
 			(layer "F.Fab")
 			(uuid "d48f2a45-4aab-42ce-8c5d-61dbcadc5f8c")
@@ -2035,7 +2035,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.it/datasheet/3/70/2/infineon_irlml0060_datasheet_en.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3307,7 +3307,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Q_NMOS_GSD"
+		(property "Value" "IRLML0060TRPBF"
 			(at 0 2.4 90)
 			(layer "F.Fab")
 			(uuid "32a37239-4258-478a-8b97-de3e236925fe")
@@ -3318,7 +3318,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.it/datasheet/3/70/2/infineon_irlml0060_datasheet_en.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3689,7 +3689,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Q_NPN_BEC"
+		(property "Value" "PMBT3904"
 			(at 0 2.4 0)
 			(layer "F.Fab")
 			(uuid "ac70b59c-c9f6-4ad0-b163-acf8a6e20653")
@@ -3700,7 +3700,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMBT3904-Q.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5758,7 +5758,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "12V"
+		(property "Value" "BZT52C12"
 			(at 0 2.1 0)
 			(layer "F.Fab")
 			(uuid "37a1186d-e648-4172-9e0e-ad7d5b6f9910")
@@ -5769,7 +5769,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://diotec.com/request/datasheet/bzt52c2v4.pdf"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6382,7 +6382,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Q_NMOS_GSD"
+		(property "Value" "IRLML0060TRPBF"
 			(at 0 2.4 90)
 			(layer "F.Fab")
 			(uuid "a85b3c23-53c2-46df-9222-579a64d0e32b")
@@ -6393,7 +6393,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.it/datasheet/3/70/2/infineon_irlml0060_datasheet_en.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7082,7 +7082,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Q_NMOS_GSD"
+		(property "Value" "IRLML0060TRPBF"
 			(at 0 2.4 90)
 			(layer "F.Fab")
 			(uuid "a2a24e10-54f7-4127-a0c1-fa6dc28bbb73")
@@ -7093,7 +7093,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.it/datasheet/3/70/2/infineon_irlml0060_datasheet_en.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7623,7 +7623,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Q_NMOS_GSD"
+		(property "Value" "IRLML0060TRPBF"
 			(at 0 2.4 90)
 			(layer "F.Fab")
 			(uuid "2fa7cff6-f558-44cf-93e2-114757290495")
@@ -7634,7 +7634,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.it/datasheet/3/70/2/infineon_irlml0060_datasheet_en.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8005,7 +8005,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "12V"
+		(property "Value" "BZT52C12"
 			(at 0 2.1 0)
 			(layer "F.Fab")
 			(uuid "6ba8d489-4336-459f-81fe-0e25e97d4dfa")
@@ -8016,7 +8016,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://diotec.com/request/datasheet/bzt52c2v4.pdf"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9694,7 +9694,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Q_NPN_BEC"
+		(property "Value" "PMBT3904"
 			(at 0 2.4 0)
 			(layer "F.Fab")
 			(uuid "eab61c7a-ad83-431f-8800-da75ef459431")
@@ -9705,7 +9705,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMBT3904-Q.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10115,7 +10115,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Q_NPN_BEC"
+		(property "Value" "PMBT3904"
 			(at 0 2.4 0)
 			(layer "F.Fab")
 			(uuid "1a6b0cff-0cfb-43e7-9f7b-549ad90c1d15")
@@ -10126,7 +10126,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMBT3904-Q.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
