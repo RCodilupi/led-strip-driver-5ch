@@ -13,9 +13,16 @@ Pending tasks and known limitations. Update this file as items are completed.
 - [ ] Verify NPN storage / switching times on hardware (simulation models are
   Diodes approximations of the Nexperia/onsemi parts actually used).
 - [ ] Run ERC/DRC in KiCad before the first PCB order (AGENTS.md rule 5).
-  Note: 4 ERC checks are currently disabled in the project
+  ERC and DRC passed clean on 2026-12-28 (DRC with no exclusions); re-run at
+  order time. Note: 4 ERC checks are currently disabled in the project
   (`single_global_label`, `four_way_junction`, `simulation_model_issue`,
   `footprint_filter`) — review whether this is intentional.
+- [ ] **Accepted deviation (2026-12-28)**: silkscreen graphic lines inside
+  footprints are 0.12 mm vs the 0.15 mm minimum declared by JLCPCB/PCBWay.
+  KiCad DRC does not check graphic line widths inside footprints. To be
+  validated by the fab's automatic check at gerber upload; if flagged, fix in
+  the Footprint Editor (set silk lines to 0.15–0.2 mm and update footprints
+  on the board) or exclude the silk layers from the gerber plot.
 - [ ] Create the annotated tag `hw/rev-A` at the first PCB order (AGENTS.md
   rule 2), freezing the sources the gerbers are generated from.
 
