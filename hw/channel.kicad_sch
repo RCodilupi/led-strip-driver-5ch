@@ -5,7 +5,7 @@
 	(uuid "3e5b292d-f58b-47f1-9e1d-8fbc2b8b44a8")
 	(paper "A4")
 	(title_block
-		(title "Led strip diver 5ch")
+		(title "Led strip driver 5ch")
 		(rev "A")
 	)
 	(lib_symbols
